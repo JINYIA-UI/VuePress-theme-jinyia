@@ -31,8 +31,20 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             TAG="$INPUT_TAG"
             git tag -f "$TAG"
-            git push origin "$TAG"
+            git push -f origin "$TAG"
           else
             TAG="${GITHUB_REF_NAME}"
           fi
-          gh release create "$TAG" --title "$TAG" --generate-notes
+
+          cat <<'EOF' > /tmp/release-notes.md
+          VuePress 2 theme built with `@jinyia-ui/ui` (58 components registered globally in Markdown).
+
+          - Breadcrumb, page info (date, word count, reading time, tags), code copy button, and image lightbox (zoom + download)
+          - Top scroll progress bar, back-to-top button, and GitHub edit link
+          - Optional Waline / Giscus comments with dark mode sync
+          - Bilingual EN / ZH starter template included (`jinyia-docs init`)
+          - Source-only GitHub release (zip / tar.gz)
+          EOF
+
+          sed -i 's/^          //' /tmp/release-notes.md
+          gh release create "$TAG" --title "$TAG" --notes-file /tmp/release-notes.md
