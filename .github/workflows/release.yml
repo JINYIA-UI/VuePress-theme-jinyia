@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Release tag (e.g. v0.1.3)'
+        description: 'Release tag (e.g. v0.1.4)'
         required: true
         type: string
 
@@ -37,12 +37,13 @@ jobs:
           fi
 
           cat <<'EOF' > /tmp/release-notes.md
-          VuePress 2 theme built with `@jinyia-ui/ui` (58 components registered globally in Markdown).
+          VuePress 2 theme built with `@jinyia-ui/ui` (64 components registered globally in Markdown).
 
           - Breadcrumb, page info (date, word count, reading time, tags), code copy button, and image lightbox (zoom + download)
           - Top scroll progress bar, back-to-top button, and GitHub edit link
           - Optional Waline / Giscus comments with dark mode sync
-          - Bilingual EN / ZH starter template included (`jinyia-docs init`)
+          - Upgraded `jinyia-docs` CLI (`--lang`, `--comment`, `--minimal`, `--install`, `add <page>`)
+          - Updated brand logo and preview screenshots
           - Source-only GitHub release (zip / tar.gz)
           EOF
 
