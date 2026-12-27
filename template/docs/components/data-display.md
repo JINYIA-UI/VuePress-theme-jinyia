@@ -21,7 +21,7 @@ const rows = [
 
 const descItems = [
   { key: 'pkg', label: '包名', value: '@jinyia-ui/ui' },
-  { key: 'version', label: '版本', value: '0.6.2' },
+  { key: 'version', label: '版本', value: '0.6.3' },
   { key: 'color', label: '主色', value: '#0052D9' },
   { key: 'license', label: '协议', value: 'MIT' },
 ]

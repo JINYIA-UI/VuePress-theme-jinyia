@@ -10,8 +10,8 @@ const TEMPLATE_DIR = path.resolve(__dirname, '../../template')
 const PKG_PATH = path.resolve(__dirname, '../../package.json')
 
 const DEFAULT_DEV_DEPS = {
-  '@jinyia-ui/ui': '^0.6.2',
-  '@jinyia-ui/vuepress-theme-jinyia': '^0.1.3',
+  '@jinyia-ui/ui': '^0.6.3',
+  '@jinyia-ui/vuepress-theme-jinyia': '^0.1.4',
   '@vuepress/bundler-vite': '^2.0.0-rc.33',
   vue: '^3.5.0',
   vuepress: '^2.0.0-rc.33',

@@ -2,7 +2,7 @@
 home: true
 heroImage: /mark.png
 heroAlt: JINYIA UI
-heroBadge: v0.6.2 · 64 Components
+heroBadge: v0.6.3 · 64 Components
 heroText: JINYIA UI
 tagline: "Jinyia UI — A Modern Vue 3 Component Library."
 installCommand: npm install @jinyia-ui/ui
