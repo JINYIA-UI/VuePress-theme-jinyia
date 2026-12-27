@@ -11,7 +11,7 @@ tags:
 
 # VuePress 2 文档主题与后台页面
 
-`@jinyia-ui/vuepress-theme-jinyia` 是基于 `@jinyia-ui/ui` 打造的即开即用 VuePress 2 **文档主题**，默认全局注册全部 58 个组件。同一套组件库也适用于**管理员后台管理页面**，可直接使用 `YAdminLayout` 搭配 `YStat`、图表组件（`YLineChart`、`YBarChart`、`YDonutChart`、`YGantt`）和 `YTable` 搭建控制台。
+`@jinyia-ui/vuepress-theme-jinyia` 是基于 `@jinyia-ui/ui` 打造的即开即用 VuePress 2 **文档主题**，默认全局注册全部 64 个组件。同一套组件库也适用于**管理员后台管理页面**，可直接使用 `YAdminLayout` 搭配 `YStat`、图表组件（`YLineChart`、`YBarChart`、`YDonutChart`、`YGantt`）和 `YTable` 搭建控制台。
 
 <YAlert tone="info" compact>开源于 <code>https://github.com/JINYIA-UI/ui</code>：<code>@jinyia-ui/ui</code> 源码与文档位于 <code>ui</code> 分支，<code>@jinyia-ui/vuepress-theme-jinyia</code> 主题维护在 <code>vuepress</code> 分支。</YAlert>
 
@@ -36,6 +36,10 @@ npm install vuepress@next @vuepress/bundler-vite@next vue @jinyia-ui/vuepress-th
 
 ```bash
 npm create @jinyia-ui/docs my-docs
+# 仅中文模板 + 预配置 Waline 评论 + 自动安装依赖
+npm create @jinyia-ui/docs my-docs -- --lang zh --comment waline --waline-url https://comment.example.com --install
+# 快速新增一篇文章页面
+npx -p @jinyia-ui/vuepress-theme-jinyia jinyia-docs add guide/deploy
 ```
 
 ## 内置功能一览

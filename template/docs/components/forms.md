@@ -21,6 +21,23 @@ const color = ref('#0052d9')
 const timeVal = ref('14:30')
 const sliderVal = ref(42)
 const tagValues = ref(['Vue 3', 'UI'])
+const transferVal = ref(['docs'])
+const transferItems = [
+  { key: 'btn', label: 'YButton', description: '基础组件' },
+  { key: 'docs', label: 'YDocsLayout', description: '布局组件' },
+  { key: 'cal', label: 'YCalendar', description: '数据展示' },
+]
+const cascaderVal = ref(['cn', 'sh', 'pd'])
+const cascaderOpts = [
+  {
+    value: 'cn',
+    label: '中国',
+    children: [
+      { value: 'sh', label: '上海', children: [{ value: 'pd', label: '浦东' }, { value: 'ja', label: '静安' }] },
+      { value: 'sz', label: '深圳', children: [{ value: 'ns', label: '南山' }] },
+    ],
+  },
+]
 const envOptions = [
   { value: 'dev', label: '开发环境', note: '本地热更新' },
   { value: 'prod', label: '生产环境', note: '静态构建发布' },
@@ -29,7 +46,7 @@ const envOptions = [
 
 # 表单组件
 
-包含 `YInput`、`YTextarea`、`YInputNumber`、`YPinInput`、`YRate`、`YFileDrop`、`YSelect`、`YSwitch`、`YCheckbox`、`YRadioGroup`、`YDatePicker`、`YColorPicker`、`YTimePicker`、`YSlider` 与 `YTagInput` 共 15 个表单组件。
+包含 `YInput`、`YTextarea`、`YInputNumber`、`YPinInput`、`YRate`、`YFileDrop`、`YSelect`、`YSwitch`、`YCheckbox`、`YRadioGroup`、`YDatePicker`、`YColorPicker`、`YTimePicker`、`YSlider`、`YTagInput`、`YTransfer` 与 `YCascader` 共 17 个表单组件。
 
 ## YInput 输入框
 
@@ -239,3 +256,31 @@ const envOptions = [
 | --- | --- | --- | --- |
 | `modelValue` | `string[]` | `[]` | 标签数组 |
 | `max` | `number` | `0` | 最大数量（0 不限） |
+
+## YTransfer 穿梭框
+
+<div class="jy-demo">
+<YTransfer v-model="transferVal" :items="transferItems" :titles="['可选', '已选']" filterable />
+</div>
+
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `modelValue` | `Array<string \| number>` | `[]` | 右侧已选键数组 |
+| `items` | `Array<{ key, label, description?, disabled? }>` | `[]` | 数据源列表 |
+| `titles` | `[string, string]` | `['Available', 'Selected']` | 左右两栏标题 |
+| `filterable` | `boolean` | `false` | 显示搜索框 |
+
+## YCascader 级联选择
+
+<div class="jy-demo">
+<div style="max-width: 280px;">
+<YCascader v-model="cascaderVal" :options="cascaderOpts" label="所在地区" clearable />
+</div>
+</div>
+
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `modelValue` | `Array<string \| number>` | `[]` | 选中值路径 |
+| `options` | `Array<{ value, label, disabled?, children? }>` | `[]` | 多级树形选项 |
+| `separator` | `string` | `' / '` | 路径分隔符 |
+| `clearable / disabled` | `boolean` | `false` | 清空按钮与禁用 |

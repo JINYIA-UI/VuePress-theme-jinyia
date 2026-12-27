@@ -2,9 +2,9 @@
 home: true
 heroImage: /mark.png
 heroAlt: JINYIA UI
-heroBadge: v0.6.2 · 58 Components
+heroBadge: v0.6.2 · 64 Components
 heroText: JINYIA UI
-tagline: "Vue 3 组件库与 VuePress 2 文档主题。"
+tagline: "Jinyia UI — A Modern Vue 3 Component Library."
 installCommand: npm install @jinyia-ui/ui
 heroCodeTitle: main.js
 heroCode: |
@@ -21,8 +21,8 @@ actions:
     link: /components/
     type: secondary
 features:
-  - title: 58 个 Vue 3 组件
-    details: 包含表单、选择器、可排序勾选表格、原生折线/条形/环形/甘特图、树形列表、轮播、代码块、滚动条与浮层组件。
+  - title: 64 个 Vue 3 组件
+    details: 包含表单、穿梭框、级联选择、日历面板、分段控制器、原生折线/条形/环形/雷达/甘特图、水印容器、滚动条与浮层组件。
   - title: CSS 变量主题
     details: 直接覆盖间距、圆角、背景与主色等 CSS 变量，内置深色模式。
   - title: VuePress 2 主题
@@ -71,7 +71,7 @@ const treeNodes = [
 ]
 const slideIndex = ref(0)
 const slides = [
-  { badge: '01', title: '58 个组件', description: '覆盖 6 大常用分类。' },
+  { badge: '01', title: '64 个组件', description: '覆盖 6 大常用分类。' },
   { badge: '02', title: 'SSR 友好', description: '弹窗 Teleports 与 useId() 已做保护。' },
 ]
 const snippet = `import { YDatePicker, YTable } from '@jinyia-ui/ui'\nimport '@jinyia-ui/ui/style.css'`
@@ -85,7 +85,7 @@ const cmdGroups = [
     title: '导航',
     items: [
       { id: 'guide', label: '安装与上手', shortcut: 'G' },
-      { id: 'components', label: '全部 58 个组件', shortcut: 'C' },
+      { id: 'components', label: '全部 64 个组件', shortcut: 'C' },
       { id: 'theme', label: '主题变量', shortcut: 'T' },
     ],
   },
@@ -176,7 +176,7 @@ function onMenuSelect(item) {
 </YCard>
 <YCard title="快速导航" subtitle="中英双语模板" padding="md">
 <div class="jy-demo-stack">
-<p class="jy-demo-note">默认打开英文首页（/），右上角下拉框可切换到简体中文（/zh/），包含 58 个组件文档。加 --minimal 可生成精简版。</p>
+<p class="jy-demo-note">默认打开英文首页（/），右上角下拉框可切换到简体中文（/zh/），包含 64 个组件文档。支持 --lang、--comment、--minimal 与 --install。</p>
 <div class="jy-demo-row">
 <YBadge tone="neutral" size="sm">docs/.vuepress/public/mark.png</YBadge>
 <YBadge tone="neutral" size="sm">docs/.vuepress/dist</YBadge>

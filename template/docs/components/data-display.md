@@ -70,16 +70,32 @@ const ganttTasks = [
   { id: 4, title: '文档与发布', assignee: 'Team', start: '2026-12-20', end: '2026-12-28', progress: 40, tone: 'accent' },
 ]
 const donutItems = [
-  { label: '表单', value: 15 },
-  { label: '数据展示', value: 19 },
+  { label: '表单', value: 17 },
+  { label: '数据展示', value: 21 },
   { label: '浮层', value: 8 },
-  { label: '其他', value: 16 },
+  { label: '其他', value: 18 },
+]
+const calDate = ref('2026-12-27')
+const calEvents = [
+  { date: '2026-12-26', title: 'v0.6.2 发布', tone: 'success' },
+  { date: '2026-12-27', title: '脚手架升级', tone: 'info' },
+]
+const radarIndicators = [
+  { name: '表单', max: 20 },
+  { name: '图表', max: 8 },
+  { name: '浮层', max: 10 },
+  { name: '布局', max: 8 },
+  { name: '基础', max: 10 },
+]
+const radarSeries = [
+  { name: 'v0.6.2', values: [15, 4, 8, 4, 7], color: '#2ba471' },
+  { name: '当前', values: [17, 5, 8, 5, 8], color: '#0052d9' },
 ]
 </script>
 
 # 数据展示
 
-包含 `YProgress`、`YAlert`、`YCard`、`YAccordion`、`YStat`、`YTable`、`YDescriptions`、`YTimeline`、`YSkeleton`、`YEmpty`、`YTree`、`YCarousel`、`YCodeBlock`、`YImage`、`YResult`、`YLineChart`、`YBarChart`、`YGantt` 与 `YDonutChart` 共 19 个组件。
+包含 `YProgress`、`YAlert`、`YCard`、`YAccordion`、`YStat`、`YTable`、`YDescriptions`、`YTimeline`、`YSkeleton`、`YEmpty`、`YTree`、`YCarousel`、`YCodeBlock`、`YImage`、`YResult`、`YLineChart`、`YBarChart`、`YGantt`、`YDonutChart`、`YCalendar` 与 `YRadarChart` 共 21 个组件。
 
 ## YProgress 进度条
 
@@ -337,7 +353,7 @@ const donutItems = [
 
 <div class="jy-demo">
 <div style="max-width: 260px;">
-<YDonutChart :items="donutItems" center-label="组件数" :center-value="58" />
+<YDonutChart :items="donutItems" center-label="组件数" :center-value="64" />
 </div>
 </div>
 
@@ -347,3 +363,29 @@ const donutItems = [
 | `size / thickness` | `number` | `156 / 22` | 直径与环宽（px） |
 | `centerLabel / centerValue` | `string / number` | `''` | 默认中心标题与数值 |
 | `showLegend` | `boolean` | `true` | 显示可交互图例 |
+
+## YCalendar 日历面板
+
+<div class="jy-demo">
+<YCalendar v-model="calDate" :events="calEvents" compact />
+</div>
+
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `modelValue` | `string` | `''` | 选中日期（`YYYY-MM-DD`） |
+| `events` | `Array<{ date, title, tone? }>` | `[]` | 日期事件列表 |
+| `locale` | `'zh' \| 'en'` | `'zh'` | 语言 |
+| `compact` | `boolean` | `false` | 紧凑高度 |
+
+## YRadarChart 雷达图
+
+<div class="jy-demo">
+<YRadarChart :indicators="radarIndicators" :series="radarSeries" :size="250" />
+</div>
+
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `indicators` | `Array<{ name, max }>` | `[]` | 维度列表 |
+| `series` | `Array<{ name, values, color? }>` | `[]` | 数据系列 |
+| `size / levels` | `number` | `250 / 4` | 画布直径与网格圈数 |
+| `showLegend` | `boolean` | `true` | 显示图例 |

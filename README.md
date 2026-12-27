@@ -5,13 +5,13 @@
 <h1 align="center">@jinyia-ui/vuepress-theme-jinyia</h1>
 
 <p align="center">
-  VuePress 2 documentation theme built with <code>@jinyia-ui/ui</code> (58 components registered globally in Markdown).<br />
+  VuePress 2 documentation theme built with <code>@jinyia-ui/ui</code> (64 components registered globally in Markdown).<br />
   Also ready for admin dashboards and management pages when paired with <code>YAdminLayout</code> and built-in chart/table components.
 </p>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@jinyia-ui/vuepress-theme-jinyia"><img src="https://img.shields.io/npm/v/@jinyia-ui/vuepress-theme-jinyia?color=0052d9&label=npm" alt="npm version" /></a>
-  <a href="https://github.com/JINYIA-UI/UI"><img src="https://img.shields.io/badge/ui-58%20components-0052d9" alt="58 components" /></a>
+  <a href="https://github.com/JINYIA-UI/UI"><img src="https://img.shields.io/badge/ui-64%20components-0052d9" alt="64 components" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0f172a" alt="License MIT" /></a>
 </p>
 
@@ -23,10 +23,12 @@
 
 ## Quick Scaffold
 
-Create a ready-to-publish bilingual docs site (English default `/`, Chinese `/zh/`) with `package.json`, logo assets, guides, and docs for all 58 components:
+Create a ready-to-publish docs site with `package.json`, logo assets, guides, and docs for all 64 components:
 
 ```bash
 npm create @jinyia-ui/docs my-docs
+# single-language Chinese starter with Waline comments + auto install
+npm create @jinyia-ui/docs my-docs -- --lang zh --comment waline --waline-url https://comment.example.com --install
 # bare starter (home + guide only)
 npm create @jinyia-ui/docs my-docs -- --minimal
 ```
@@ -35,7 +37,21 @@ Inside an existing directory:
 
 ```bash
 npx -p @jinyia-ui/vuepress-theme-jinyia jinyia-docs init
+npx -p @jinyia-ui/vuepress-theme-jinyia jinyia-docs add guide/deploy --title "Deploy Guide"
 ```
+
+### CLI Options
+
+| Flag | Description |
+| --- | --- |
+| `--title <name>` | Set site title & brand name |
+| `--lang <both\|en\|zh>` | Bilingual (default) or single-language template |
+| `--comment <none\|waline\|giscus>` | Pre-configure Waline or Giscus comments |
+| `--waline-url <url>` | Set Waline `serverURL` |
+| `--repo <url>` | Set GitHub repository URL |
+| `--minimal` | Generate minimal starter (home + guide only) |
+| `--install` | Automatically run package manager install |
+| `--yes, -y` / `--force` | Skip prompts / overwrite existing files |
 
 Start the dev server or build static files to `docs/.vuepress/dist`:
 

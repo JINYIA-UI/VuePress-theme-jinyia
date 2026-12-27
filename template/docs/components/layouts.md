@@ -29,7 +29,7 @@ const adminGroups = [
 
 # 页面布局
 
-包含 `YAppShell`、`YDocsLayout`、`YAdminLayout` 与 `YScrollbar` 共 4 个布局组件，前三个支持 `contained` 内嵌预览。
+包含 `YAppShell`、`YDocsLayout`、`YAdminLayout`、`YScrollbar` 与 `YWatermark` 共 5 个布局组件，前三个支持 `contained` 内嵌预览。
 
 ## YAppShell 站点外壳
 
@@ -104,3 +104,18 @@ const adminGroups = [
 | `mode` | `'container' \| 'page'` | `'container'` | 容器滚动条或页面进度条 |
 | `height / maxHeight` | `string` | `''` | 容器滚动高度 |
 | `always` | `boolean` | `false` | 始终显示滑块 |
+
+## YWatermark 水印容器
+
+<div class="jy-demo" style="padding: 0; overflow: hidden;">
+<YWatermark text="JINYIA UI">
+<div style="padding: 40px 24px; color: var(--text-2); font-size: 13.5px;">原生 Canvas 平铺水印，自动适配浅色与深色模式。</div>
+</YWatermark>
+</div>
+
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `text` | `string` | `'JINYIA UI'` | 水印文案 |
+| `fontSize / rotate` | `number` | `14 / -22` | 字号与旋转角度 |
+| `gap` | `[number, number]` | `[120, 88]` | 横纵向间距 |
+| `opacity / zIndex` | `number` | `0.08 / 9` | 透明度与层级 |

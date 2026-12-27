@@ -11,7 +11,7 @@ tags:
 
 # VuePress 2 Docs Theme & Admin UI
 
-`@jinyia-ui/vuepress-theme-jinyia` is a ready-to-use VuePress 2 **documentation theme** built with `@jinyia-ui/ui` (58 components globally registered for Markdown). The same component suite can also be used for **admin dashboards and management pages** by combining `YAdminLayout`, `YStat`, charts (`YLineChart`, `YBarChart`, `YDonutChart`, `YGantt`), and `YTable`.
+`@jinyia-ui/vuepress-theme-jinyia` is a ready-to-use VuePress 2 **documentation theme** built with `@jinyia-ui/ui` (64 components globally registered for Markdown). The same component suite can also be used for **admin dashboards and management pages** by combining `YAdminLayout`, `YStat`, charts (`YLineChart`, `YBarChart`, `YDonutChart`, `YGantt`), and `YTable`.
 
 <YAlert tone="info" compact>Open source in <code>https://github.com/JINYIA-UI/ui</code>: <code>@jinyia-ui/ui</code> source &amp; docs live on the <code>ui</code> branch, and <code>@jinyia-ui/vuepress-theme-jinyia</code> is maintained on the <code>vuepress</code> branch.</YAlert>
 
@@ -36,6 +36,10 @@ Or scaffold a complete bilingual site in one command:
 
 ```bash
 npm create @jinyia-ui/docs my-docs
+# single-language Chinese starter with Waline comments
+npm create @jinyia-ui/docs my-docs -- --lang zh --comment waline --waline-url https://comment.example.com --install
+# add a new markdown page inside an existing docs project
+npx -p @jinyia-ui/vuepress-theme-jinyia jinyia-docs add guide/deploy
 ```
 
 ## Built-in Features

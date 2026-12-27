@@ -8,7 +8,7 @@ export default defineUserConfig({
     '/': {
       lang: 'en-US',
       title: 'JINYIA UI',
-      description: 'Vue 3 UI components and VuePress 2 theme.',
+      description: 'Jinyia UI — A Modern Vue 3 Component Library.',
     },
     '/zh/': {
       lang: 'zh-CN',
@@ -40,7 +40,7 @@ export default defineUserConfig({
               text: 'Guide',
               children: [
                 { text: 'Getting Started', link: '/guide/' },
-                { text: 'Components (58)', link: '/components/' },
+                { text: 'Components (64)', link: '/components/' },
                 { text: 'Theme Tokens', link: '/theme/' },
               ],
             },
@@ -48,17 +48,17 @@ export default defineUserConfig({
           '/components/': [
             {
               text: 'Overview',
-              children: [{ text: 'All Components (58)', link: '/components/' }],
+              children: [{ text: 'All Components (64)', link: '/components/' }],
             },
             {
               text: 'Categories',
               children: [
-                { text: 'Elements (7)', link: '/components/elements.html' },
-                { text: 'Forms (15)', link: '/components/forms.html' },
-                { text: 'Data Display (19)', link: '/components/data-display.html' },
+                { text: 'Elements (8)', link: '/components/elements.html' },
+                { text: 'Forms (17)', link: '/components/forms.html' },
+                { text: 'Data Display (21)', link: '/components/data-display.html' },
                 { text: 'Navigation (5)', link: '/components/navigation.html' },
                 { text: 'Overlays (8)', link: '/components/overlays.html' },
-                { text: 'Layouts (4)', link: '/components/layouts.html' },
+                { text: 'Layouts (5)', link: '/components/layouts.html' },
               ],
             },
           ],
@@ -69,7 +69,7 @@ export default defineUserConfig({
                 { text: 'Colors & Radius', link: '/theme/' },
                 { text: 'VuePress Theme', link: '/vuepress/' },
                 { text: 'Getting Started', link: '/guide/' },
-                { text: 'All Components (58)', link: '/components/' },
+                { text: 'All Components (64)', link: '/components/' },
               ],
             },
           ],
@@ -80,7 +80,7 @@ export default defineUserConfig({
                 { text: 'Features & Comments', link: '/vuepress/' },
                 { text: 'Getting Started', link: '/guide/' },
                 { text: 'Colors & Radius', link: '/theme/' },
-                { text: 'All Components (58)', link: '/components/' },
+                { text: 'All Components (64)', link: '/components/' },
               ],
             },
           ],
@@ -108,7 +108,7 @@ export default defineUserConfig({
               children: [
                 { text: '安装与上手', link: '/zh/guide/' },
                 { text: 'VuePress 主题', link: '/zh/vuepress/' },
-                { text: '组件总览 (58)', link: '/components/' },
+                { text: '组件总览 (64)', link: '/components/' },
                 { text: '主题与变量', link: '/theme/' },
               ],
             },

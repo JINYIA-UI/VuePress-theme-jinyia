@@ -12,11 +12,17 @@ const tags = ref(['Vue 3', 'Tencent Blue', 'CSS Vars'])
 function removeTag(index) {
   tags.value.splice(index, 1)
 }
+const period = ref('week')
+const periodOpts = [
+  { value: 'day', label: '日' },
+  { value: 'week', label: '周' },
+  { value: 'month', label: '月' },
+]
 </script>
 
 # 基础组件
 
-包含 `YButton`、`YTabs`、`YBadge`、`YTag`、`YAvatar`、`YDivider` 与 `YKbd` 共 7 个基础组件。
+包含 `YButton`、`YTabs`、`YBadge`、`YTag`、`YAvatar`、`YDivider`、`YKbd` 与 `YSegmented` 共 8 个基础组件。
 
 ## YButton 按钮
 
@@ -139,3 +145,16 @@ function removeTag(index) {
 | 属性 | 类型 | 默认值 | 说明 |
 | --- | --- | --- | --- |
 | `size` | `'sm' \| 'md'` | `'md'` | 按键尺寸 |
+
+## YSegmented 分段控制器
+
+<div class="jy-demo">
+<YSegmented v-model="period" :options="periodOpts" label="周期切换" />
+</div>
+
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `modelValue` | `string \| number` | `''` | 当前选中值 |
+| `options` | `Array<string \| { value, label, disabled? }>` | `[]` | 选项列表 |
+| `size` | `'sm' \| 'md'` | `'md'` | 高度预设 |
+| `block / disabled` | `boolean` | `false` | 撑满宽度或禁用 |
