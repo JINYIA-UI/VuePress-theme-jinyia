@@ -1,6 +1,6 @@
 {
   "name": "@jinyia-ui/vuepress-theme-jinyia",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "VuePress 2 theme built with @jinyia-ui/ui.",
   "license": "MIT",
   "type": "module",
@@ -20,7 +20,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@jinyia-ui/ui": "^0.6.3"
+    "@jinyia-ui/ui": "^0.6.4"
   },
   "peerDependencies": {
     "vue": "^3.4.0",
@@ -32,11 +32,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/JINYIA-UI/VuePress-theme.git"
+    "url": "git+https://github.com/JINYIA-UI/VuePress-theme-jinyia.git"
   },
-  "homepage": "https://github.com/JINYIA-UI/VuePress-theme#readme",
+  "homepage": "https://github.com/JINYIA-UI/VuePress-theme-jinyia#readme",
   "bugs": {
-    "url": "https://github.com/JINYIA-UI/VuePress-theme/issues"
+    "url": "https://github.com/JINYIA-UI/VuePress-theme-jinyia/issues"
   },
   "keywords": [
     "vuepress",

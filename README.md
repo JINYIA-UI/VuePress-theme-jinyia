@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./template/docs/.vuepress/public/mark.png" alt="JINYIA UI" width="64" height="64" />
+  <img src="https://raw.githubusercontent.com/JINYIA-UI/UI/ui/public/mark.png" alt="JINYIA UI" width="64" height="64" />
 </p>
 
 <h1 align="center">@jinyia-ui/vuepress-theme-jinyia</h1>
@@ -12,20 +12,21 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/@jinyia-ui/vuepress-theme-jinyia"><img src="https://img.shields.io/npm/v/@jinyia-ui/vuepress-theme-jinyia?color=0052d9&label=npm" alt="npm version" /></a>
   <a href="https://github.com/JINYIA-UI/UI"><img src="https://img.shields.io/badge/ui-64%20components-0052d9" alt="64 components" /></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0f172a" alt="License MIT" /></a>
+  <a href="https://github.com/JINYIA-UI/VuePress-theme-jinyia/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-0f172a" alt="License MIT" /></a>
 </p>
 
 <p align="center">
   <a href="https://jinyiaui.com/#/">Component Showcase & Docs</a> ·
   <a href="https://jinyiaui.com/#/vuepress">Theme Guide</a> ·
-  <a href="https://github.com/JINYIA-UI/UI">UI Repository</a>
+  <a href="https://github.com/JINYIA-UI/UI">UI Repository</a> ·
+  <a href="https://github.com/JINYIA-UI/VuePress-theme-jinyia">GitHub</a>
 </p>
 
 ## Previews
 
 | Documentation Theme | Admin Dashboard |
 | --- | --- |
-| ![Documentation theme preview](./template/docs/.vuepress/public/preview-docs.png) | ![Admin dashboard preview](./template/docs/.vuepress/public/preview-admin.png) |
+| ![Documentation theme preview](https://raw.githubusercontent.com/JINYIA-UI/UI/ui/public/preview-docs.png) | ![Admin dashboard preview](https://raw.githubusercontent.com/JINYIA-UI/UI/ui/public/preview-admin.png) |
 
 ## Quick Scaffold
 
@@ -186,4 +187,4 @@ editLink: true
 
 ## License
 
-[MIT](./LICENSE) © 2026 JINYIA UI
+[MIT](https://github.com/JINYIA-UI/VuePress-theme-jinyia/blob/main/LICENSE) © 2026 JINYIA UI
