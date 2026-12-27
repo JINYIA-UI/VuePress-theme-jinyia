@@ -15,6 +15,12 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0f172a" alt="License MIT" /></a>
 </p>
 
+<p align="center">
+  <a href="https://jinyiaui.com/#/">Component Showcase & Docs</a> ·
+  <a href="https://jinyiaui.com/#/vuepress">Theme Guide</a> ·
+  <a href="https://github.com/JINYIA-UI/UI">UI Repository</a>
+</p>
+
 ## Previews
 
 | Documentation Theme | Admin Dashboard |
@@ -175,6 +181,7 @@ editLink: true
 
 ## Related Repository
 
+- Live component showcase & tutorials: [https://jinyiaui.com/#/](https://jinyiaui.com/#/)
 - Component library & showcase docs: [JINYIA-UI/UI](https://github.com/JINYIA-UI/UI)
 
 ## License
